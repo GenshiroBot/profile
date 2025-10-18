@@ -1,0 +1,58 @@
+body {
+  background-image: url('img.jpg');
+}
+
+.container {
+  display: flex;
+  align-items: center;
+}
+
+.container img {
+  border-radius: 30%;
+  width: 70px;
+  right: auto;
+  margin-right: 20px;
+}
+
+.container h3 {
+  font-size: 30px;
+  top: auto;
+  margin-top: 5px;
+  font-family: Monospace;
+  color: white;
+}
+
+.header-bar {
+  width: 500px;
+  background-color: rgba(255, 255, 255, 0.5);
+  backdrop-filter: blur(5px);
+  -webkit-backdrop-filter: blur();
+ position: fixed;
+ font-family: Monospace;
+ color: white;
+}
+
+h2 {
+  font-family: Monospace;
+  color: white;
+}
+
+p {
+  font-family: Monospace;
+  color: white;
+  text-align: center;
+}
+
+td {
+  background-color: rgba(255, 255, 255, 0.5);
+  backdrop-filter: blur(5px);
+  -webkit-backdrop-filter: blur(5px);
+  text-align: center;
+  color: white;
+  font-family: Monospace;
+}
+
+a {
+  display: block;
+  text-align: center;
+}
